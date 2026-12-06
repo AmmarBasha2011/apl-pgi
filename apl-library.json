@@ -1,0 +1,20 @@
+{
+  "name": "pgi",
+  "package": "pgi",
+  "version": "1.0.0",
+  "title": "مكتبة pgi — مكتبة pgi للغة APL للغة APL",
+  "description": "مكتبة pgi للغة APL. كلمات عربية للغة APL تلف حزمة pgi.",
+  "entry": "pgi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pgi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pgi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pgi"
+}
